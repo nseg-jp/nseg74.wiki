@@ -6,7 +6,7 @@ Node.jsのインストール
 最新のNodeの入れ方
 * [Installing Node.js via package manager | Node.js](https://nodejs.org/en/download/package-manager/)
 
-
+以下は事前調査分
 * [いまアツいJavaScript！ゼロから始めるNode.js入門〜5分で環境構築編〜](http://liginc.co.jp/web/programming/node-js/85318)
 * [Homebrewでnode.jsとnpmをインストール – bulblub](http://bulblub.com/2013/04/20/install_nodejs_with_homebrew/)
 * [Node.jsの管理をHomebrewからnodebrewに変える - Qiita](http://qiita.com/takeshi81/items/805f504503cd93151ca6)
