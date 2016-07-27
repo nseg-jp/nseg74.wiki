@@ -25,3 +25,4 @@ Node.jsのインストール
 * [Electronでファイルやフォルダの選択 - Qiita](http://qiita.com/khirose/items/6544342fd4141345bb19)
 * [Electronでsqlite3を使ったアプリ | Scimpr Blog](http://blog.scimpr.com/2016/01/24/electron%E3%81%A7sqlite3%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA/)
 * [electron でsqlite3を使うときに起こるエラー - Qiita](http://qiita.com/shghdyji/items/20d2a913e3e492726c55)
+* [React と Redux を使った Electron 環境を作ってみました - A Day In The Life](http://glassonion.hatenablog.com/entry/2016/03/09/220535)
